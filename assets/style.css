@@ -109,16 +109,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .light-tall { display: none; }
 /* Handy: eigener ruhiger Bogen statt der gestauchten Desktop-Linie (Umut, 19. Dez 2026) */
 @media (max-width: 859px) { .light-wide { display: none; } .light-tall { display: block; top: auto; bottom: 0; height: 300px; } }
+/* Ab 860 px: Höhe, Handy, Katze und Schrift hängen an der Fensterhöhe, damit auch flache Fenster (1280 × 720) Handy und
+   Katze ganz zeigen (Umut, 19. Dez 2026). --phone-h ist die Außenhöhe des Handys, die Breite folgt aus 430 × 932 + Rahmen. */
 @media (min-width: 860px) {
-  .dune { background-image: url('/assets/hero-wide.jpg'); }
-  .dune-in { display: grid; grid-template-columns: 1fr 320px; column-gap: 64px; min-height: 760px; padding-top: 136px; }
+  .dune { --hero-h: clamp(520px, 100svh, 860px); --hero-top: clamp(80px, 13svh, 120px); --hero-foot: clamp(28px, 6svh, 56px); --phone-h: min(672px, calc(var(--hero-h) - var(--hero-top) - var(--hero-foot))); --phone-w: calc((var(--phone-h) - 18px) * 0.4614 + 18px); background-image: url('/assets/hero-wide.jpg'); }
+  .dune-in { display: grid; grid-template-columns: 1fr var(--phone-w); grid-template-rows: auto 1fr; column-gap: 64px; min-height: var(--hero-h); padding-top: var(--hero-top); padding-bottom: var(--hero-foot); }
   .dune-text { grid-column: 1; grid-row: 1; }
-  .dune h1 { font-size: clamp(60px, 6.6vw, 80px); }
-  .dune .sub { font-size: 19px; }
-  .dune-phone { display: block; grid-column: 2; grid-row: 1 / span 2; margin-bottom: -120px; }
-  .dune-phone .phone { background: #1a1a1c; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); padding: 9px; border-radius: 48px; }
-  .dune-phone .phone img { border-radius: 39px; }
-  .dune-cat { grid-column: 1; grid-row: 2; width: 200px; margin: 32px 0 48px 8px; padding: 0; align-self: end; }
+  .dune-icon { width: clamp(52px, 8.4svh, 72px); height: auto; }
+  .dune h1 { margin-top: clamp(12px, 2.4svh, 20px); font-size: clamp(44px, min(6.6vw, 9svh), 80px); }
+  .dune .sub { margin-top: clamp(10px, 1.9svh, 16px); font-size: clamp(17px, 2.3svh, 19px); }
+  .dune-phone { display: block; grid-column: 2; grid-row: 1 / span 2; }
+  .dune-phone .phone { background: #1a1a1c; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); padding: 9px; border-radius: calc(var(--phone-w) * 0.15); }
+  .dune-phone .phone img { border-radius: calc(var(--phone-w) * 0.15 - 9px); }
+  .dune-cat { grid-column: 1; grid-row: 2; width: auto; height: clamp(110px, 25svh, 232px); margin: clamp(12px, 2.6svh, 32px) 0 0 8px; padding: 0; align-self: end; }
 }
 
 .screens { margin: 32px 0 0; list-style: none; display: flex; gap: 20px; justify-content: center; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px var(--gutter) 24px; scrollbar-width: none; }
