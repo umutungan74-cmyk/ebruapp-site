@@ -100,6 +100,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .dune h1 { margin: 20px 0 0; font: 900 clamp(44px, 12.6vw, 60px)/1.04 'Satoshi', system-ui, sans-serif; letter-spacing: -0.025em; text-wrap: balance; }
 .dune h1 span { display: block; }
 .dune .sub { margin: 16px 0 0; max-width: 27em; color: #f5f2ec; text-shadow: 0 1px 12px rgba(10, 10, 12, 0.35); }
+.dune .sub span { display: block; text-wrap: balance; }
 .dune .store { background: #f5f2ec; color: #0b0b0c; }
 .dune-phone { display: none; }
 .dune-cat { width: 190px; height: auto; margin: auto auto 56px 8px; padding-top: 24px; box-sizing: content-box; }
@@ -117,7 +118,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .dune-text { grid-column: 1; grid-row: 1; }
   .dune-icon { width: clamp(52px, 8.4svh, 72px); height: auto; }
   .dune h1 { margin-top: clamp(12px, 2.4svh, 20px); font-size: clamp(44px, min(6.6vw, 9svh), 80px); }
-  .dune .sub { margin-top: clamp(10px, 1.9svh, 16px); font-size: clamp(17px, 2.3svh, 19px); }
+  .dune .sub { margin-top: clamp(10px, 1.9svh, 16px); font-size: clamp(17px, 2.3svh, 19px); max-width: 34em; }
   .dune-phone { display: block; grid-column: 2; grid-row: 1 / span 2; }
   .dune-phone .phone { background: #1a1a1c; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); padding: 9px; border-radius: calc(var(--phone-w) * 0.15); }
   .dune-phone .phone img { border-radius: calc(var(--phone-w) * 0.15 - 9px); }
