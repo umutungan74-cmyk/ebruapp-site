@@ -72,7 +72,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .bar { display: flex; align-items: center; justify-content: space-between; min-height: 72px; }
 .brand { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font: 900 22px/1 'Satoshi', system-ui, sans-serif; letter-spacing: -0.01em; }
 .brand img { width: auto; height: 22px; }
-@media (prefers-color-scheme: light) { .brand img { filter: invert(1); } }
 .langs { display: flex; }
 .langs a { min-width: 44px; min-height: 44px; display: grid; place-items: center; color: var(--secondary); text-decoration: none; font-size: 15px; font-weight: 700; }
 .langs a[aria-current] { color: var(--text); }
@@ -93,7 +92,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .bar { position: relative; z-index: 2; }
 .wide .bar, .wide .langs a[aria-current] { color: #f5f2ec; }
 .wide .langs a { color: rgba(245, 242, 236, 0.78); }
-@media (prefers-color-scheme: light) { .wide .brand img { filter: none; } }
 .dune { position: relative; overflow: hidden; color: #f5f2ec; background: #0a0a0c url('/assets/hero-tall.jpg') center bottom / cover no-repeat; }
 .dune-in { position: relative; max-width: 1120px; min-height: min(860px, 100svh); margin-inline: auto; padding: 104px var(--gutter) 0; display: flex; flex-direction: column; }
 .dune-icon { width: 72px; height: 72px; display: block; }
