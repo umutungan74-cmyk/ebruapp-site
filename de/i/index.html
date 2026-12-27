@@ -20,10 +20,11 @@
 </head>
 <body>
 
-<header class="bar"><a class="brand" href="/"><img src="/assets/brand-mark.png" alt="" width="13" height="22">ebru</a></header>
+<header class="bar"><a class="brand" href="/">ebru</a></header>
 <main class="invite">
 <div class="hero"><div class="icon"><img src="/assets/app-icon.png" width="512" height="512" alt=""></div></div>
-<h1 id="lead">Du wurdest zu ebru eingeladen.</h1>
+<h1 id="lead">Du wurdest
+zu ebru eingeladen.</h1>
 <p class="sub" id="sub">Beten ist leichter zu zweit.</p>
 <div id="with-code" class="invite-actions">
 <a class="store" id="open" href="ebru://">In ebru öffnen</a>
@@ -36,7 +37,7 @@
 <p class="sub" id="missing" hidden>In diesem Link fehlt der Einladungscode. Bitte um einen neuen Link.</p>
 </main>
 <script>(function(){
-var T={"de":{"title":"Einladung zu ebru","lead":"Du wurdest zu ebru eingeladen.","sub":"Beten ist leichter zu zweit.","open":"In ebru öffnen","store":"Bald im App Store","codeLabel":"Dein Code","copy":"Code kopieren","copied":"Kopiert","how":"Noch nicht installiert? Lade ebru, öffne dann diesen Link noch einmal oder gib den Code unter Freunde ein.","missing":"In diesem Link fehlt der Einladungscode. Bitte um einen neuen Link."},"tr":{"title":"ebru daveti","lead":"ebru’ya davet edildin.","sub":"Birlikte kılınca namaz daha kolay.","open":"ebru’da aç","store":"Yakında App Store’da","codeLabel":"Kodun","copy":"Kodu kopyala","copied":"Kopyalandı","how":"Henüz yüklü değil mi? ebru’yu indir, sonra bu bağlantıyı tekrar aç ya da kodu Arkadaşlar bölümünde gir.","missing":"Bu bağlantıda davet kodu yok. Yeni bir bağlantı iste."},"en":{"title":"Invite to ebru","lead":"You were invited to ebru.","sub":"Praying is easier together.","open":"Open in ebru","store":"Coming soon to the App Store","codeLabel":"Your code","copy":"Copy code","copied":"Copied","how":"Not installed yet? Get ebru, then open this link again or enter the code under Friends.","missing":"This link has no invite code. Please ask for a new link."}};
+var T={"de":{"title":"Einladung zu ebru","lead":"Du wurdest\nzu ebru eingeladen.","sub":"Beten ist leichter zu zweit.","open":"In ebru öffnen","store":"Bald im App Store","codeLabel":"Dein Code","copy":"Code kopieren","copied":"Kopiert","how":"Noch nicht installiert? Lade ebru, öffne dann diesen Link noch einmal oder gib den Code unter Freunde ein.","missing":"In diesem Link fehlt der Einladungscode. Bitte um einen neuen Link."},"tr":{"title":"ebru daveti","lead":"ebru’ya davet edildin.","sub":"Birlikte kılınca namaz daha kolay.","open":"ebru’da aç","store":"Yakında App Store’da","codeLabel":"Kodun","copy":"Kodu kopyala","copied":"Kopyalandı","how":"Henüz yüklü değil mi? ebru’yu indir, sonra bu bağlantıyı tekrar aç ya da kodu Arkadaşlar bölümünde gir.","missing":"Bu bağlantıda davet kodu yok. Yeni bir bağlantı iste."},"en":{"title":"Invite to ebru","lead":"You were invited\nto ebru.","sub":"Praying is easier together.","open":"Open in ebru","store":"Coming soon to the App Store","codeLabel":"Your code","copy":"Copy code","copied":"Copied","how":"Not installed yet? Get ebru, then open this link again or enter the code under Friends.","missing":"This link has no invite code. Please ask for a new link."}};
 var l=(function(){var l;try{l=localStorage.getItem('ebru.lang')}catch(e){}if(["de","tr","en"].indexOf(l)<0){l=((navigator.languages&&navigator.languages[0])||navigator.language||'').slice(0,2).toLowerCase();if(l!=='de'&&l!=='tr')l='en'}return l})();if(!T[l])l='en';var t=T[l];
 document.documentElement.lang=l;document.title=t.title;
 var raw=new URLSearchParams(location.search).get('c')||'';
