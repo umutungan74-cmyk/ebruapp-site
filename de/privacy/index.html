@@ -27,7 +27,7 @@
 <body>
 
 <header class="bar"><a class="brand" href="/de/">ebru</a><nav class="langs" aria-label="Sprache"><a href="/de/privacy/" lang="de" hreflang="de" aria-current="true">DE</a><a href="/tr/privacy/" lang="tr" hreflang="tr">TR</a><a href="/en/privacy/" lang="en" hreflang="en">EN</a></nav></header>
-<main class="doc"><h1>Datenschutz</h1><p class="stand">Stand: 27. Dezember 2026</p>
+<main class="doc"><h1>Datenschutz</h1><p class="stand">Stand: 28. Dezember 2026</p>
 <p class="lead">Deine Gebetsdaten bleiben auf deinem Gerät und, wenn du in iCloud angemeldet bist und die Sicherung nicht ausschaltest, in deinem eigenen iCloud-Konto bei Apple. Für Käufe, Absturz- und Leistungsberichte, die Koran-Rezitation, die Moschee-Suche und anonyme Nutzungszähler nutzt ebru einige Dienste, die unten einzeln aufgeführt sind. Nur wenn du die Freunde-Funktion einschaltest, gehen einige deiner Daten auch an unseren Server (siehe Abschnitt 5). Auch wenn du dich mit Apple anmeldest, entsteht dort ein Konto, ohne Gebetsdaten (siehe Abschnitt 6).</p>
 
 
@@ -90,8 +90,44 @@
 <p>Wann du gebetet hast (keine Uhrzeiten), welche Texte du gelernt hast und dein Standort. Anzahl, Lernstand und welche Gebete du heute abgehakt hast sind aus, bis du es ausdrücklich erlaubst.</p>
 
 <h3>Wer was sieht</h3>
-<p>Nur Personen, mit denen du per Einladung oder Benutzername befreundet bist, sehen deinen Namen, deine Farbe, die geschafften Tage der letzten 35 Tage und eure gemeinsame Serie. Wenn du es erlaubst, sehen sie außerdem, wie viele Gebete du heute abgehakt hast (z. B. „3/5“, ohne Uhrzeit), und deinen Lernstand (z. B. „Station 5/22“). Hast du gesondert zugestimmt, sehen sie für heute und gestern auch, welche Gebete du abgehakt hast, ohne Uhrzeit, und können darauf reagieren. Hast du ein Profilbild gewählt, sehen es nur deine bestätigten Freunde; blockierst du jemanden, sieht er es nicht mehr. Freunde können ein Profilbild melden. Es gibt kein öffentliches Profil und keine Rangliste. Freunde findet man über den exakten Benutzernamen. Push-Token und Einstellungen sehen Freunde nicht.</p>
-<p>Schaltest du „Tagesstatus vor Freunden verbergen“ ein, sehen Freunde nur noch deinen Namen und dein Bild: keine geschafften Tage, keine Serie, keine Anzahl und keinen Lernstand. Sie können dich nicht erinnern und bekommen keine Mitteilung, wenn du den Tag geschafft hast. In manchen Situationen schaltet die App diese Einstellung von selbst ein und sagt es dir. Der Server erfährt nur, dass der Status verborgen ist, nicht warum. Du kannst sie in den Einstellungen jederzeit ändern.</p>
+<p>Nur Personen, mit denen du per Einladung oder Benutzername befreundet bist, sehen deinen Namen, deine Farbe, die geschafften Tage der letzten 35 Tage und eure gemeinsame Serie. Wenn du es erlaubst, sehen sie außerdem, wie viele Gebete du heute und gestern abgehakt hast (z. B. „3/5“, ohne Uhrzeit), und deinen Lernstand (z. B. „Station 5/22“). Hast du gesondert zugestimmt, sehen sie für heute und gestern auch, welche Gebete du abgehakt hast, ohne Uhrzeit, und können darauf reagieren. Ist dein Tag geschafft, können sie eine Mitteilung bekommen. Hast du ein Profilbild gewählt, sehen es nur deine bestätigten Freunde; blockierst du jemanden, sieht er es nicht mehr. Freunde können ein Profilbild melden. Es gibt kein öffentliches Profil und keine Rangliste. Freunde findet man über den exakten Benutzernamen. Push-Token und Einstellungen sehen Freunde nicht.</p>
+<p>Schaltest du „Tagesstatus vor Freunden verbergen“ ein, sehen Freunde nur noch deinen Namen und dein Bild: keine geschafften Tage, keine Serie, keine Anzahl und keinen Lernstand. Sie können dich nicht erinnern und bekommen keine Mitteilung, wenn du den Tag geschafft hast. In manchen Situationen schaltet die App diese Einstellung von selbst ein und sagt es dir. Nutzt du das gemeinsame Sternbild, schaltet die App diese Einstellung nicht von selbst ein. Der Server erfährt nur, dass der Status verborgen ist, nicht warum. Du kannst sie in den Einstellungen jederzeit ändern.</p>
+<h3>Euer Sternbild (freiwillig)</h3>
+<p>Das gemeinsame Sternbild ist aus, bis du ihm in einem eigenen Schritt ausdrücklich zustimmst. Es beginnt erst, wenn auch dein Freund zugestimmt hat. Es ist dazu da, dass ihr gemeinsam dranbleibt: Eure Gebete werden zu Lichtern an einem gemeinsamen Himmel.</p>
+<p><b>Was wir dafür speichern</b></p>
+<ul>
+<li>seit welchem Tag du zugestimmt hast und bis zu welchem Tag deine Lichter gezählt sind</li>
+<li>ob du vorher „Tagesstatus vor Freunden verbergen“ eingeschaltet hattest, damit wir es nach einem Widerruf wiederherstellen können</li>
+<li>ob dein Tag zählt (ja oder nein)</li>
+<li>für jede Freundschaft eine gemeinsame Zahl aller Lichter, eure Serie, den letzten Tag, an dem der automatische Schutz eure Serie gehalten hat, und wie lang eure längste Serie ohne diesen Schutz wäre</li>
+</ul>
+<p>Die App meldet außerdem für abgeschlossene Tage, wie viele Lichter (0 bis 5) du hattest, normalerweise einmal am Tag. Der Server zählt sie sofort zur gemeinsamen Zahl dazu und speichert deine einzelne Meldung nicht. Welche Gebete es waren und um wie viel Uhr, überträgt die App dabei nicht. Mit deiner Zustimmung löschen wir auch die Angaben zu Anzahl und einzelnen Gebeten, die du vorher mit Freunden geteilt hast.</p>
+<p><b>Was dein Freund sieht und was er ausrechnen kann</b></p>
+<p>Dein Freund sieht eure gemeinsame Zahl, eure Serie, ob dein Tag heute zählt, und die Tage der letzten Woche, die bei euch beiden gezählt haben. Andere Freunde sehen eure gemeinsame Zahl nicht.</p>
+<p><b>Verbirgst du gerade deinen Tagesstatus? Wenn du zustimmst, sehen ihn alle deine Freunde wieder</b>, nicht nur der Freund, mit dem du das Sternbild teilst: an welchen der letzten 35 Tage du den Tag geschafft hast, eure Serie und, wenn du ihn teilst, deinen Lernstand. Darauf weisen wir dich vor dem Zustimmen hin. Schaltest du das Sternbild wieder aus, ist er wieder verborgen.</p>
+<p><b>Wichtig: Ihr seid nur zu zweit. Dein Freund kennt seine eigenen Lichter und sieht, wie eure Zahl wächst. Daraus kann er ausrechnen, wie viele Gebete du an einem Tag hattest.</b> Sind es fünf, weiß er damit auch, dass es alle waren. Stimme nur zu, wenn das für dich in Ordnung ist.</p>
+<p>Pausentage bleiben auf deinem Gerät. Die App meldet sie wie gewöhnliche Tage, der Server erfährt nichts davon.</p>
+<p><b>Rechtsgrundlage</b></p>
+<p>Diese Angaben lassen auf deine Religionsausübung schließen. Rechtsgrundlage ist deine ausdrückliche Einwilligung, Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO.</p>
+<p><b>Widerruf</b></p>
+<p>Du kannst jederzeit widerrufen: in den Einstellungen unter „Freunde & Datenschutz“ mit dem Schalter „Gemeinsames Sternbild“. Auch wenn du „Tagesstatus vor Freunden verbergen“ einschaltest, endet das Sternbild, und dein Tagesstatus bleibt verborgen. Sobald der Widerruf bei uns ankommt, löschen wir:</p>
+<ul>
+<li>seit wann du zugestimmt hast und bis wann gezählt wurde</li>
+<li>in allen deinen Freundschaften die gemeinsame Zahl, für euch beide</li>
+<li>den letzten Schutztag und die Angabe, wie lang eure Serie ohne Schutz wäre</li>
+</ul>
+<p>Eure normale Serie bleibt. Hatte der automatische Schutz sie verlängert, rechnen wir sie zurück, als hätte es ihn nie gegeben. Sie kann dadurch kürzer werden. Keiner von euch sieht das Sternbild mehr. Stimmt ihr später beide wieder zu, beginnt die Zahl bei null.</p>
+<p>Hattest du deinen Tagesstatus vorher verborgen, ist er danach wieder verborgen. Sonst gelten wieder deine übrigen Freunde-Einstellungen, und Freunde sehen wieder deine geschafften Tage der letzten 35 Tage.</p>
+<p><b>Wie lange</b></p>
+<ul>
+<li>Zustimmung, gezählter Tag und der gemerkte Stand von „verbergen“: bis zum Widerruf oder bis du dein Konto löschst</li>
+<li>gemeinsame Zahl, Schutztag und Serie ohne Schutz: bis einer von euch widerruft, die Freundschaft endet oder einer von euch sein Konto löscht</li>
+<li>eure normale Serie: bis die Freundschaft endet oder einer von euch sein Konto löscht</li>
+<li>„Tag zählt“: Einträge, die älter als 35 Tage sind, löscht der Server, sobald deine App den nächsten Tag meldet, sonst mit deinem Konto</li>
+</ul>
+<h3>Anstupsen</h3>
+<p>Anstupsen ist aus, bis du ihm in einer eigenen Frage zustimmst. Die Zustimmung zur Freunde-Funktion gilt dafür nicht. Die Frage kommt erst, wenn dein erster Freund verbunden ist. Jeder Freund kann dich höchstens einmal am Tag anstupsen, auch wenn du deinen Tagesstatus verbirgst. Du bekommst dann eine Mitteilung „… stupst dich an.“ mit seinem Namen, ohne Hinweis aufs Gebet. Wir speichern, wer wen an welchem Tag angestupst hat und ob du es erlaubst.</p>
+<p>In den Einstellungen kannst du „Anstupsen erlauben“ jederzeit ausschalten. Solange es aus ist, speichern wir keinen Eintrag, wenn dich jemand anstupst, und du bekommst keine Mitteilung. Dein Freund erfährt das nicht: Unser Server antwortet ihm in beiden Fällen gleich. Rechtsgrundlage ist deine Einwilligung, Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO. Einträge, die älter als 35 Tage sind, löscht der Server, sobald einer von euch den nächsten Tag meldet, sonst mit dem Konto.</p>
 <h3>Push-Mitteilungen</h3>
 <p>Freunde-Mitteilungen enthalten den Namen und einen festen Text, zum Beispiel „… hat den Tag geschafft.“ Sie werden über den Push-Dienst von Expo und danach über Apple oder Google zugestellt.</p>
 

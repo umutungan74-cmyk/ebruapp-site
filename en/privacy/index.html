@@ -27,7 +27,7 @@
 <body>
 
 <header class="bar"><a class="brand" href="/en/">ebru</a><nav class="langs" aria-label="Language"><a href="/de/privacy/" lang="de" hreflang="de">DE</a><a href="/tr/privacy/" lang="tr" hreflang="tr">TR</a><a href="/en/privacy/" lang="en" hreflang="en" aria-current="true">EN</a></nav></header>
-<main class="doc"><h1>Privacy</h1><p class="stand">Last updated: 27 December 2026</p>
+<main class="doc"><h1>Privacy</h1><p class="stand">Last updated: 28 December 2026</p>
 <p class="lead">Your prayer data stays on your device and, if you are signed in to iCloud and leave the backup on, in your own iCloud account with Apple. For purchases, crash and performance reports, Quran recitation, the mosque search and anonymous usage counters, ebru uses a few services, each listed below. Only if you turn on the Friends feature does some of your data also go to our server (see section 5). If you sign in with Apple, an account is created there too, without prayer data (see section 6).</p>
 
 
@@ -90,8 +90,44 @@
 <p>When you prayed (no times), which texts you learned and your location. The number of prayers, your learning progress and which prayers you ticked off today stay off until you explicitly allow them.</p>
 
 <h3>Who sees what</h3>
-<p>Only people you are friends with through an invitation or username can see your name, your colour, your completed days from the last 35 days and your shared streak. If you allow it, they also see how many prayers you ticked off today (e.g. "3/5", without times) and your learning progress (e.g. "station 5/22"). If you agreed separately, they also see which prayers you ticked off today and yesterday, without times, and can react to them. If you chose a profile picture, only your confirmed friends can see it; if you block someone, they can no longer see it. Friends can report a profile picture. There is no public profile and no leaderboard. Friends are found by their exact username. Friends cannot see your push token or settings.</p>
-<p>If you turn on "Hide my daily status from friends", friends only see your name and your picture: no completed days, no streak, no number of prayers and no learning progress. They can't remind you and get no notification when you complete the day. In some situations the app turns this setting on by itself and tells you. The server only learns that the status is hidden, not why. You can change it in the settings at any time.</p>
+<p>Only people you are friends with through an invitation or username can see your name, your colour, your completed days from the last 35 days and your shared streak. If you allow it, they also see how many prayers you ticked off today and yesterday (e.g. "3/5", without times) and your learning progress (e.g. "station 5/22"). If you agreed separately, they also see which prayers you ticked off today and yesterday, without times, and can react to them. When you complete your day, they may get a notification. If you chose a profile picture, only your confirmed friends can see it; if you block someone, they can no longer see it. Friends can report a profile picture. There is no public profile and no leaderboard. Friends are found by their exact username. Friends cannot see your push token or settings.</p>
+<p>If you turn on "Hide my daily status from friends", friends only see your name and your picture: no completed days, no streak, no number of prayers and no learning progress. They can't remind you and get no notification when you complete the day. In some situations the app turns this setting on by itself and tells you. If you use the shared constellation, the app does not turn this setting on by itself. The server only learns that the status is hidden, not why. You can change it in the settings at any time.</p>
+<h3>Your constellation (optional)</h3>
+<p>The shared constellation is off until you explicitly agree to it in a separate step. It only begins once your friend has agreed too. Its purpose is to help you both keep going: your prayers become lights in one shared sky.</p>
+<p><b>What we store for it</b></p>
+<ul>
+<li>the day you agreed, and the day up to which your lights have been counted</li>
+<li>whether you had "Hide my daily status from friends" turned on before, so that we can restore it if you withdraw</li>
+<li>whether your day counts (yes or no)</li>
+<li>for each friendship, one shared number of all lights, your streak, the last day on which the automatic protection kept your streak going, and how long your longest streak would be without that protection</li>
+</ul>
+<p>For completed days, the app also reports how many lights (0 to 5) you had, normally once a day. The server adds them to the shared number right away and does not store your individual report. The app does not send which prayers they were or at what time. When you agree, we also delete the number of prayers and the individual prayers you had shared with friends before.</p>
+<p><b>What your friend sees and what they can work out</b></p>
+<p>Your friend sees your shared number, your streak, whether your day counts today, and the days of the last week that counted for both of you. Other friends do not see your shared number.</p>
+<p><b>Are you hiding your daily status right now? If you agree, all your friends will see it again</b>, not only the friend you share the constellation with: on which of the last 35 days you completed the day, your shared streak and, if you share it, your learning progress. We point this out before you agree. If you turn the constellation off again, it is hidden again.</p>
+<p><b>Important: there are only two of you. Your friend knows their own lights and sees your shared number grow. From that, they can work out how many prayers you had on a given day.</b> If it was five, they also know it was all of them. Only agree if you are comfortable with that.</p>
+<p>Pause days stay on your device. The app reports them like ordinary days, and the server learns nothing about them.</p>
+<p><b>Legal basis</b></p>
+<p>This information can reveal your religious practice. The legal basis is your explicit consent, Art. 6(1)(a) and Art. 9(2)(a) GDPR.</p>
+<p><b>Withdrawing</b></p>
+<p>You can withdraw at any time: in Settings under "Friends & privacy", with the switch "Shared constellation". Turning on "Hide my daily status from friends" also ends the constellation, and your daily status stays hidden. As soon as your withdrawal reaches us, we delete:</p>
+<ul>
+<li>when you agreed and up to which day was counted</li>
+<li>the shared number in all of your friendships, for both of you</li>
+<li>the last protected day and how long your streak would be without protection</li>
+</ul>
+<p>Your normal streak stays. If the automatic protection had extended it, we recalculate it as if the protection had never existed. It may get shorter. Neither of you sees the constellation anymore. If you both agree again later, the number starts at zero.</p>
+<p>If your daily status was hidden before, it is hidden again. Otherwise your other friends settings apply again, and friends see your completed days of the last 35 days again.</p>
+<p><b>How long</b></p>
+<ul>
+<li>consent, counted day and the remembered "hide" setting: until you withdraw or delete your account</li>
+<li>shared number, protected day and streak without protection: until one of you withdraws, the friendship ends or one of you deletes their account</li>
+<li>your normal streak: until the friendship ends or one of you deletes their account</li>
+<li>"day counts": the server deletes entries older than 35 days as soon as your app reports the next day, otherwise with your account</li>
+</ul>
+<h3>Nudges</h3>
+<p>Nudges are off until you agree to them in a separate question. Your consent to the Friends feature does not cover them. The question only appears once your first friend is connected. Each friend can nudge you at most once a day, even if you hide your daily status. You then get a notification "… nudged you." with their name and no mention of prayer. We store who nudged whom on which day, and whether you allow it.</p>
+<p>You can turn off "Allow nudges" in Settings at any time. While it is off, we store no entry when someone nudges you, and you get no notification. Your friend is not told: our server gives them the same answer in both cases. The legal basis is your consent, Art. 6(1)(a) and Art. 9(2)(a) GDPR. The server deletes entries older than 35 days as soon as one of you reports the next day, otherwise with the account.</p>
 <h3>Push notifications</h3>
 <p>Friend notifications contain the name and a fixed text, for example "… completed the day." They are delivered through Expo's push service and then through Apple or Google.</p>
 
